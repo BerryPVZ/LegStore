@@ -1,0 +1,331 @@
+/* Adapted from user-provided iWebKit 6 CSS by Christopher Plieger. Original retained alongside this file. */
+body[data-theme="ios3"]>header,body[data-theme="ios3"]>footer{z-index: 100; position: fixed; width: 100%;}
+body[data-theme="ios3"]>header{background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(rgba(230,230,230,1)), color-stop(3%, rgba(181,192,206,1)), color-stop(50%, rgba(136,155,179,1)), color-stop(51%, rgba(127,148,176,1)), color-stop(97%, rgba(109,131,161,1)), color-stop(98%, rgba(45,48,51,1)), to(rgba(45,48,51,1)));}
+body[data-theme="ios3"]>footer{background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#2d3033), color-stop(2%, #2d3033),color-stop(3%, #e6e6e6),color-stop(4%, #b5c0ce), color-stop(50%, #889bb3), color-stop(51%, #7f94b0), to(#6d83a1));}
+body[data-theme="ios3"]>header{top: 0;}
+body[data-theme="ios3"]>footer{bottom: 0;}
+body[data-theme="ios3"]>header>nav>a{color: white;}
+body[data-theme="ios3"]> header > nav > a.leftnav[data-nav-type=arrow]{-webkit-border-image: url("svg/navigation/leftnative.svg") 0 4 0 13; border-width: 0 5px 0 14px; padding-right: 4px; background: url('svg/navigation/leftnativetouch.svg') center center no-repeat; background-size: 1px 1px;}
+body[data-theme="ios3"]> header > nav > a.rightnav[data-nav-type=arrow]{-webkit-border-image: url("svg/navigation/rightnative.svg") 0 13 0 4; border-width: 0 14px 0 5px; padding-left: 4px; background: url('svg/navigation/rightnativetouch.svg') center center no-repeat; background-size: 1px 1px;}
+body[data-theme="ios3"]> header > nav > a.leftnav[data-nav-type=arrow].click{-webkit-border-image: url("svg/navigation/leftnativetouch.svg") 0 4 0 13;}
+body[data-theme="ios3"]> header > nav > a.rightnav[data-nav-type=arrow].click{-webkit-border-image: url("svg/navigation/rightnativetouch.svg") 0 13 0 4;}
+body[data-theme="ios3"]> header > nav > a[data-nav-type=button]{-webkit-border-image: url("svg/navigation/nativebutton.svg") 0 4 0 4; border-width: 0 4px 0 4px; padding: 0 5px 0 5px; background: url('svg/navigation/nativebuttontouch.svg') center center no-repeat; background-size: 1px 1px;}
+body[data-theme="ios3"]> header > nav > a[data-nav-type=button][data-color=blue]{-webkit-border-image: url("svg/navigation/bluebutton.svg") 0 4 0 4; border-width: 0 5px 0 5px; padding: 0 5px 0 5px;}
+body[data-theme="ios3"]> header > nav > a[data-nav-type=button].click{-webkit-border-image: url("svg/navigation/nativebuttontouch.svg") 0 4 0 4;}
+body[data-theme="ios3"]>header>h1{color: white;}
+@media screen and (width: 480px){body[data-theme="ios3"]> header > nav > a.leftnav[data-nav-type=arrow]{border-width: 0 4px 0 12px;}
+body[data-theme="ios3"]> header > nav > a.rightnav[data-nav-type=arrow]{border-width: 0 12px 0 4px;}
+body[data-theme="ios3"]> header > nav > a[data-nav-type=button]{border-width: 0 4px 0 4px;}
+body[data-theme="ios3"]> header > nav > a[data-nav-type=button][data-color=blue]{border-width: 0 4px 0 4px;}}
+body[data-theme="ios3"]>header,body[data-theme="ios3"]>footer{height: 44px;}
+body[data-theme="ios3"]>header>nav{width: 310px; position: relative; top: 7px; left: 5px; height: 31px; z-index: 1;}
+body[data-theme="ios3"]>header>nav>a{display: block; height: 31px; line-height: 31px; text-decoration: none; text-shadow: rgba(0, 0, 0, 0.6) 0 -1px 0; font-size: 12px; font-weight: bold; z-index: 1;}
+body[data-theme="ios3"] > header > nav > a.leftnav[data-nav-type=arrow],body[data-theme="ios3"] > header > nav > a.leftnav[data-nav-type=button]{float: left;}
+body[data-theme="ios3"] > header > nav > a.rightnav[data-nav-type=arrow],body[data-theme="ios3"] > header > nav > a.rightnav[data-nav-type=button]{float: right;}
+body[data-theme="ios3"]>header h1{font-size: 20px; line-height: 44px; text-shadow: rgba(0, 0, 0, 0.6) 0 -1px 0; z-index: 0; height: 44px; width: 320px; position: absolute; top: 0; text-align: center; margin: 0;}
+body[data-theme="ios3"] > header > nav > a[data-nav-type=button]{-webkit-border-radius: 4px;}
+body[data-theme="ios3"] > header > nav > a.leftnav[data-nav-type=arrow]{border-radius: 17px 4px 4px 17px;}
+body[data-theme="ios3"] > header > nav > a.rightnav[data-nav-type=arrow]{border-radius: 4px 17px 17px 4px;}
+@media screen and (width: 480px){body[data-theme="ios3"]>header,body[data-theme="ios3"]>footer{height: 32px;}
+body[data-theme="ios3"]>header>nav{width: 472px; top: 4px; left: 4px; height: 25px;}
+body[data-theme="ios3"]>header>nav>a{height: 25px; line-height: 25px; font-weight: 400;}
+body[data-theme="ios3"] > header > nav > a.leftnav[data-nav-type=arrow]{padding-left: 0 -1px;}
+body[data-theme="ios3"] > header > nav > a.rightnav[data-nav-type=arrow]{padding-right: 0 -1px;}
+body[data-theme="ios3"]>header>h1{font-size: 15px; line-height: 32px; height: 32px; width: 480px;}}
+body[data-theme="ios3"]{-webkit-background-size: 0.438em 100%; background: -webkit-gradient(linear,left top,right top,from(#c5ccd4), color-stop(71%, #c5ccd4), color-stop(72%, #cbd2d8), to(#cbd2d8));}
+body[data-theme="ios3"] #main{z-index: 50; margin-top: 44px; height: 416px; overflow: scroll; -webkit-overflow-scrolling: touch; overflow-x: hidden;}
+body[data-theme="ios3"] #main>header>h2,body[data-theme="ios3"] #main>aside h4,body[data-theme="ios3"] #main>aside p{color: #4c566c; text-shadow: #FFF 0 1px 0;}
+body[data-theme="ios3"] #main>aside a{color: #009; text-shadow: #FFF 0 1px 0; text-decoration: none;}
+body[data-theme="ios3"] #main section{background: white; border: 1px solid #ababab;}
+body[data-theme="ios3"] #main section h3{color: rgb(73,102,145);}
+body[data-theme="ios3"] #main section>nav>a{color: black;}
+body[data-theme="ios3"] #main section>nav a{background: url('svg/elements.svg') 229px -110px no-repeat;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail] a{background: url('svg/elements.svg') 229px -104px no-repeat;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] a{background: url('svg/elements.svg') 229px -87px no-repeat, -webkit-gradient(linear, left top, left bottom, color-stop(0, rgb(239,242,246)), color-stop(1, rgb(214,220,229))) no-repeat; background-size: auto auto, 88px 88px;}
+body[data-theme="ios3"] #main section>nav a.click{background: url('svg/elements.svg') 283px -110px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6));}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail] a.click{background: url('svg/elements.svg') 283px -104px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6));}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] a.click{background: -webkit-gradient(linear, left top, left bottom, color-stop(0, rgb(239,242,246)), color-stop(1, rgb(214,220,229))) no-repeat, url('svg/elements.svg') 283px -87px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6)); background-size: 88px 88px, auto auto, auto auto;}
+body[data-theme="ios3"] #main section>nav[data-image-type=icon]>a>small{color: #324f85;}
+body[data-theme="ios3"] #main section>nav>a.click p,body[data-theme="ios3"] #main section>nav[data-image-type=icon]>a.click small,body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a.click>small,body[data-theme="ios3"] #main section>nav[data-image-type=image]>a.click>div,body[data-theme="ios3"] #main section>nav[data-image-type=image]>a.click>small{color: white;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>small,body[data-theme="ios3"] #main section>nav[data-image-type=image]>a>small,body[data-theme="ios3"] #main section>nav[data-image-type=image]>a>div{color: #808080;}
+body[data-theme="ios3"] #main fieldset[data-input-type=select]>select{background: url('svg/elements.svg') 280px -300px no-repeat;}
+body[data-theme="ios3"] #main fieldset[data-input-type=button]>input{background: white;}
+body[data-theme="ios3"] #main fieldset[data-input-type=radiobutton]>input:checked+label{color: #335086;}
+@media screen and (width: 480px){body[data-theme="ios3"] #main{margin-top: 32px; height: 268px; width: 480px;}
+body[data-theme="ios3"] #main section>nav a{background-position: 389px -110px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail] a{background-position: 389px -104px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] a{background: url('svg/elements.svg') 389px -87px no-repeat, -webkit-gradient(linear, left top, left bottom, color-stop(0, rgb(239,242,246)), color-stop(1, rgb(214,220,229))) no-repeat; background-size: auto auto, 88px 88px;}
+body[data-theme="ios3"] #main section>nav a.click{background: url('svg/elements.svg') 443px -110px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6));}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail] a.click{background: url('svg/elements.svg') 443px -104px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6));}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] a.click{background: -webkit-gradient(linear, left top, left bottom, color-stop(0, rgb(239,242,246)), color-stop(1, rgb(214,220,229))) no-repeat, url('svg/elements.svg') 443px -87px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6)); background-size: 88px 88px, auto auto, auto auto;}
+body[data-theme="ios3"] #main fieldset[data-input-type=select]>select{background: url('svg/elements.svg') 440px -300px no-repeat;}}
+@media screen and (width: 320px){body[data-theme="ios3"] [data-hide=ipod],body[data-theme="ios3"] [data-hide=portrait],body[data-theme="ios3"] [data-hide=ipod-portrait]{display: none;}}
+body[data-theme="ios3"] #main>header>h2{font-weight: bold; font-size: 17px; margin: 0 0 5px 20px;}
+body[data-theme="ios3"] #main>header:first-child{margin-top: 17px;}
+body[data-theme="ios3"] #main section{margin-top: 20px;}
+body[data-theme="ios3"] #main>header + section{margin-top: 0;}
+body[data-theme="ios3"] #main section h3{color: rgb(73,102,145); font-weight: bold; font-size: 12pt; line-height: 14pt; margin: 0;}
+body[data-theme="ios3"] #main section{-webkit-border-radius: 8px; margin: 0 9px 20px 9px; width: 300px;}
+body[data-theme="ios3"] #main section>article{margin: 5px 0 5px 10px; width: 280px;}
+body[data-theme="ios3"] #main section>article>p{margin: 0 2px; text-align: justify;}
+body[data-theme="ios3"] #main>aside{text-align: center; width: 300px; margin-left: 10px;}
+body[data-theme="ios3"] #main>aside h4{font-weight: bold; font-size: 17px; margin: 20px auto 0;}
+body[data-theme="ios3"] #main>aside p{font-size: 17px; margin: 0;}
+body[data-theme="ios3"] #main section + aside p{margin-top: -15px;}
+body[data-theme="ios3"] #main section + aside header + p{margin-top: 0px;}
+body[data-theme="ios3"] #main>aside + section,body[data-theme="ios3"] #main>aside + header{margin-top: 20px;}
+body[data-theme="ios3"] #main section>nav{overflow: hidden; white-space: nowrap;}
+body[data-theme="ios3"] #main section>nav:first-child,body[data-theme="ios3"] #main section>nav:first-child>a:first-child,body[data-theme="ios3"] #main section fieldset:first-child>input,body[data-theme="ios3"] #main section fieldset:first-child>textarea,body[data-theme="ios3"] #main section fieldset:first-child>select{border-top-left-radius: 7px; border-top-right-radius: 7px;}
+body[data-theme="ios3"] #main section>nav:last-child,body[data-theme="ios3"] #main section>nav:last-child>a:last-child,body[data-theme="ios3"] #main section fieldset:last-child>input,body[data-theme="ios3"] #main section fieldset:last-child>textarea,body[data-theme="ios3"] #main section fieldset:last-child>select{border-bottom-left-radius: 7px; border-bottom-right-radius: 7px;}
+body[data-theme="ios3"] #main section>nav>a{display: block; text-decoration: none; white-space: nowrap;}
+body[data-theme="ios3"] #main section>nav>a,body[data-theme="ios3"] #main fieldset{border: 0; border-bottom: 1px solid #ababab;}
+body[data-theme="ios3"] #main section>nav:last-child>a:last-child,body[data-theme="ios3"] #main section>form:last-child>fieldset:last-child,body[data-theme="ios3"] #main fieldset>input,body[data-theme="ios3"] #main fieldset:last-child{border: 0;}
+body[data-theme="ios3"] #main section>nav[data-image-type=icon]>a>img{width: 32px; height: 32px; margin: 6px 0 0 5px; float: left;}
+body[data-theme="ios3"] #main section>nav[data-image-type=none]>a>img{display: none;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>img{height: 55px; float: left;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a{height: 55px; position: relative;}
+body[data-theme="ios3"] #main section>nav[data-image-type=none]>a,body[data-theme="ios3"] #main section>nav[data-image-type=icon]>a{height: 43px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image]>a{height: 88px; position: relative;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image]>a>img{height: 88px; float: left;}
+body[data-theme="ios3"] #main section>nav>a>p{margin: 0 0 0 10px; float: left; white-space: nowrap; text-overflow: ellipsis; font-weight: bold; font-size: 17px; overflow: hidden;}
+body[data-theme="ios3"] #main section>nav[data-image-type=icon]>a>small{font-size: 17px; text-overflow: ellipsis; overflow: hidden; max-width: auto; white-space: nowrap; float: right; line-height: 43px; height: 43px; margin-right: 30px; width: auto;}
+body[data-theme="ios3"] #main section>nav[data-image-type=icon]>a>p{line-height: 43px; height: 43px; max-width: 235px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=none]>a>p{line-height: 43px; height: 43px; max-width: 275px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image]>a>p{line-height: 88px; height: 88px; max-width: 190px; position: absolute; left: 83px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>p{line-height: 55px; max-width: 219px; display: block;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>small + p{line-height: 20px; max-width: 219px; display: block; position: absolute; top: 9px; left: 55px; font-size: 14px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>small{position: absolute; top: 29px; left: 67px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 216px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=none] img{display: none;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>p + small:before{content: "<small> BEFORE <P> IN HTML"; font-size: 17px; color: red; background: yellow; height: 30px; display: inline-block; line-height: 30px; margin-top: -20px; margin-left: -68px; width: 298px; border-radius: 8px; text-align: center; border: 1px solid red;}
+body[data-theme="ios3"] #main fieldset[data-input-type=radiobutton]>label+input:before{content: "<label> AFTER <input> IN HTML"; font-size: 17px; color: red; background: yellow; height: 43px; display: inline-block; line-height: 43px; width: 298px; border-radius: 8px; text-align: center; border: 1px solid red;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] small{position: absolute; left: 95px; top: 15px; font-weight: bold; max-width: 188px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] div{position: absolute; left: 94px; top: 57px; height: 22px; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 115px; font-size: 12px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] div[data-stars=zero]:before{content: "No reviews"; padding-right: 10000px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] div[data-stars=one]{width: 59px; background: url('svg/elements.svg') -59px -218px, url('svg/elements.svg') 14px -280px, url('svg/elements.svg') 28px -280px, url('svg/elements.svg') 42px -280px no-repeat, url('svg/elements.svg') 56px -280px; background-size: 214% auto; background-repeat: no-repeat;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] div[data-stars=two]{width: 59px; background: url('svg/elements.svg') -59px -218px, url('svg/elements.svg') -45px -218px, url('svg/elements.svg') 28px -280px, url('svg/elements.svg') 42px -280px no-repeat, url('svg/elements.svg') 56px -280px; background-size: 214% auto; background-repeat: no-repeat;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] div[data-stars=three]{width: 59px; background: url('svg/elements.svg') -59px -218px, url('svg/elements.svg') -45px -218px, url('svg/elements.svg') -31px -218px, url('svg/elements.svg') 42px -280px no-repeat, url('svg/elements.svg') 56px -280px; background-size: 214% auto; background-repeat: no-repeat;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] div[data-stars=four]{width: 59px; background: url('svg/elements.svg') -59px -218px, url('svg/elements.svg') -45px -218px, url('svg/elements.svg') -31px -218px, url('svg/elements.svg') -17px -218px, url('svg/elements.svg') 56px -280px; background-size: 214% auto; background-repeat: no-repeat;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] div[data-stars=five]{width: 59px; background: url('svg/elements.svg') -59px -218px, url('svg/elements.svg') -45px -218px, url('svg/elements.svg') -31px -218px, url('svg/elements.svg') -17px -218px, url('svg/elements.svg') -3px -218px; background-size: 214% auto; background-repeat: no-repeat;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] div:not([data-stars=zero]){padding-left: 70px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] a:first-child img,body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail] a:first-child img{border-top-left-radius: 7px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] a:last-child img,body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail] a:last-child img{border-bottom-left-radius: 7px;}
+body[data-theme="ios3"] #main input{-webkit-appearance: none;}
+body[data-theme="ios3"] #main fieldset[data-input-type=field]>input{width: 280px; margin-left: -10px; padding: 0 10px; font-size: 17px; background: transparent; font-weight: bold; display: block; height: 43px; -webkit-border-radius: 0;}
+body[data-theme="ios3"] #main fieldset[data-input-type=labelfield]>input{width: 175px; float: right; color: #385487; font-weight: normal; font-size: 14px; height: 43px; padding: 0 10px 0 0; -webkit-border-radius: 0;}
+body[data-theme="ios3"] #main fieldset[data-input-type=labelfield]>label{overflow: hidden; text-overflow: ellipsis; max-width: 100px; width: 100px; display: block; white-space: nowrap; float: left;}
+body[data-theme="ios3"] #main fieldset{padding: 0; margin: 0; background: transparent; font-size: 17px; font-weight: bold; line-height: 43px; padding-left: 10px; position: relative;}
+body[data-theme="ios3"] #main fieldset[data-input-type=checkbox] input{width: 76px; height: 27px; border: 0; float: right; margin: 8px 8px 0 0; background: url('svg/elements.svg') 76px -35px; -webkit-border-radius: 16px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=checkbox] input:checked{background: url('svg/elements.svg') 125px -35px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=checkbox] input[data-color=orange]{background: url('svg/elements.svg') 76px -1px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=checkbox] input[data-color=orange]:checked{background: url('svg/elements.svg') 125px -1px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=checkbox]>label{white-space: nowrap; text-overflow: ellipsis; overflow: hidden; width: 180px; display: inline-block;}
+body[data-theme="ios3"] #main fieldset[data-input-type=radiobutton]>input{width: 100%; height: 100%; z-index: 2; position: absolute; left: 0; margin: 0; -webkit-border-radius: 0;}
+body[data-theme="ios3"] #main fieldset[data-input-type=radiobutton]>label{width: 100%; height: 100%; display: block; margin-left: -10px; padding-left: 10px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=radiobutton]>input:checked{background: url('svg/elements.svg') 225px 14px no-repeat;}
+body[data-theme="ios3"] #main fieldset[data-input-type=radiobutton]>input:checked.click{background: url('svg/elements.svg') 279px 14px no-repeat;}
+body[data-theme="ios3"] #main fieldset:last-child[data-input-type=button].click{-webkit-border-bottom-left-radius: 7px; -webkit-border-bottom-right-radius: 7px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=button].click,body[data-theme="ios3"] #main fieldset[data-input-type=button]>input.click,body[data-theme="ios3"] #main fieldset[data-input-type=select]>select.click,body[data-theme="ios3"] #main fieldset[data-input-type=select].click,body[data-theme="ios3"] #main fieldset[data-input-type=radiobutton]>input.click +label{background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6)); color: white;}
+body[data-theme="ios3"] #main fieldset[data-input-type=radiobutton]>input:checked.click +label{color: white;}
+body[data-theme="ios3"] #main fieldset[data-input-type=select],body[data-theme="ios3"] #main fieldset[data-input-type=button].click,body[data-theme="ios3"] #main fieldset[data-input-type=button],body[data-theme="ios3"] #main fieldset[data-input-type=textarea]{padding: 0;}
+body[data-theme="ios3"] #main fieldset[data-input-type=select]>select{height: 43px; width: 300px; -webkit-border-radius: 0; border: 0; padding-left: 10px; font-size: 17px; font-weight: bold; -webkit-appearance: listbox;}
+body[data-theme="ios3"] #main fieldset[data-input-type=button]>input{padding: 0 10px; width: 300px; height: 43px; font-size: 17px; font-weight: bold; -webkit-border-radius: 0;}
+body[data-theme="ios3"] #main fieldset[data-input-type=textarea]{width: 300px; line-height: 0;}
+body[data-theme="ios3"] #main fieldset[data-input-type=textarea]>textarea{padding: 5px 10px; width: 278px; height: 100%; -webkit-border-radius: 0; -webkit-appearance: none; border: 0; font-size: 16px;}
+body[data-theme="ios3"] #main section fieldset[data-input-type=labelfield]:first-child>input{-webkit-border-top-left-radius: 0;}
+body[data-theme="ios3"] #main section fieldset[data-input-type=labelfield]:last-child>input{-webkit-border-bottom-left-radius: 0;}
+body[data-theme="ios3"] #main section fieldset[data-input-type=checkbox]:last-child>input,body[data-theme="ios3"] #main section fieldset[data-input-type=checkbox]:first-child>input{-webkit-border-radius: 4px;}
+@media screen and (width: 480px){body[data-theme="ios3"] #main{top: 32px;}
+body[data-theme="ios3"] #main section,body[data-theme="ios3"] #main>aside,body[data-theme="ios3"] fieldset[data-input-type=textarea],body[data-theme="ios3"] #main fieldset[data-input-type=button]>input,body[data-theme="ios3"] #main fieldset[data-input-type=select]>select,body[data-theme="ios3"] #main fieldset[data-input-type=textarea]{width: 460px;}
+body[data-theme="ios3"] #main section>article,body[data-theme="ios3"] #main fieldset[data-input-type=field]>input{width: 440px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=icon]>a>p{max-width: 395px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=none]>a>p{max-width: 435px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image]>a>p{max-width: 350px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>p,body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>small + p{max-width: 379px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>small{max-width: 376px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>p + small:before,body[data-theme="ios3"] #main fieldset[data-input-type=radiobutton]>label+input:before{width: 458px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] small{max-width: 348px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=labelfield]>input{width: 270px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=labelfield]>label{max-width: 170px; width: 170px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=checkbox]>label{width: 340px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=textarea]>textarea{width: 438px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=radiobutton]>input:checked{background: url('svg/elements.svg') 385px 14px no-repeat;}}
+body[data-theme="ios3"]>footer{-webkit-column-width: auto;}
+body[data-theme="ios3"]>footer[data-elementcount=three]{-webkit-column-count: 3;}
+body[data-theme="ios3"]>footer[data-elementcount=four]{-webkit-column-count: 4;}
+body[data-theme="ios3"]>footer[data-elementcount=five]{-webkit-column-count: 5;}
+body[data-theme="ios3"]>footer>a{display: block; height: 44px; text-align: center;}
+body[data-theme="ios3"]>footer img{height: 19px; margin-top: 12px;}
+@media screen and (width: 480px){body[data-theme="ios3"]>footer>a{height: 32px;}
+body[data-theme="ios3"]>footer img{height: 15px; margin-top: 8px;}
+body[data-theme="ios3"] [data-hide=ipod],body[data-theme="ios3"] [data-hide=landscape],body[data-theme="ios3"] [data-hide=ipod-landscape]{display: none;}}
+body[data-theme="ios3"]{margin: 0; font-family: Arial, Helvetica, sans-serif; -webkit-text-size-adjust: none; -webkit-touch-callout: none; overflow-x: hidden; -webkit-tap-highlight-color: rgba(0,0,0,0);}
+body[data-theme="ios3"] footer,body[data-theme="ios3"] header,body[data-theme="ios3"] #ipadmenu{-webkit-transition-property: -webkit-transform;}
+body[data-theme="ios3"] #main ~ #main{top: 0; position: absolute;}
+body[data-theme="ios3"] header,body[data-theme="ios3"] footer,body[data-theme="ios3"] #main,body[data-theme="ios3"] section,body[data-theme="ios3"] p,body[data-theme="ios3"] #ipadmenu,body[data-theme="ios3"] header>nav{-webkit-transform-style: preserve-3d;}
+body[data-theme="ios3"] [data-ui=gallery]{background: white;}
+body[data-theme="ios3"] [data-ui=gallery]>img{width: 75px; margin-left: 4px;}
+body[data-theme="ios3"] [data-ui=gallery]>img:first-child,body[data-theme="ios3"] [data-ui=gallery]>img:nth-child(2),body[data-theme="ios3"] [data-ui=gallery]>img:nth-child(3),body[data-theme="ios3"] [data-ui=gallery]>img:nth-child(4){margin-top: 4px;}
+@media screen and (max-width: 767px){body[data-theme="ios3"] #ipadmenu,body[data-theme="ios3"] [data-ipadnav="left"]{display: none;}}
+@media screen and (min-width: 768px){body[data-theme="ios3"] #ipadmenu{width: 300px; border-right: 1px solid black; top: 44px; position: absolute; bottom: 44px; left: 0;}
+body[data-theme="ios3"] #ipadmenu>section{position: absolute; top: 0; left: 0; padding: 0; margin: 0;}
+body[data-theme="ios3"] #ipadmenu>section:not(:first-child){display: none;}
+body[data-theme="ios3"] [data-ipadnav="left"]>h1{width: 290px;}
+body[data-theme="ios3"] #ipadmenu~#main{position: absolute; right: 0;}
+body[data-theme="ios3"]{background: #e1e4e9;}
+body[data-theme="ios3"]>header{background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#ffffff), color-stop(2%, #ffffff), color-stop(3%, #f4f5f7), color-stop(50%, #dfe1e6), color-stop(97%, #a8acb9), color-stop(98%,#7a8091), to(#7a8091)), url(svg/elements.svg);}
+body[data-theme="ios3"]>footer{background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#7f7f7f), color-stop(2%, #7f7f7f),color-stop(3%, #edeef1), color-stop(50%, #d9dbe1), to(#a5a9b6));}
+body[data-theme="ios3"]>header h1{color: #717880; text-shadow: #e6e7eb 0 1px 0;}
+body[data-theme="ios3"]> header > nav > a{text-shadow: none;}
+body[data-theme="ios3"]> header > nav > a.leftnav[data-nav-type=arrow]{-webkit-border-image: url("svg/navigation/leftgray.svg") 0 4 0 13; background: url('svg/navigation/leftgraytouch.svg') center center no-repeat;}
+body[data-theme="ios3"]> header > nav > a.leftnav[data-nav-type=arrow].click{-webkit-border-image: url("svg/navigation/leftgraytouch.svg") 0 4 0 13;}
+body[data-theme="ios3"]> header > nav > a.rightnav[data-nav-type=arrow].click{-webkit-border-image: url("svg/navigation/rightgraytouch.svg") 0 13 0 4;}
+body[data-theme="ios3"]> header > nav > a.rightnav[data-nav-type=arrow]{-webkit-border-image: url("svg/navigation/rightgray.svg") 0 13 0 4; background: url('svg/navigation/rightgraytouch.svg') center center no-repeat;}
+body[data-theme="ios3"]> header > nav > a[data-nav-type=button]{-webkit-border-image: url("svg/navigation/graybutton.svg") 0 4 0 4; background: url('svg/navigation/graybuttontouch.svg') center center no-repeat;}
+body[data-theme="ios3"]> header > nav > a[data-nav-type=button].click{-webkit-border-image: url("svg/navigation/graybuttontouch.svg") 0 4 0 4;}
+body[data-theme="ios3"]> header > nav > a[data-nav-type=button][data-color=blue]{background: url("svg/navigation/nativebuttontouch.svg") center center no-repeat; background-size: 1px 1px;}
+body[data-theme="ios3"]> header > nav > a[data-nav-type=button][data-color=blue].click{-webkit-border-image: url("svg/navigation/nativebuttontouch.svg") 0 4 0 4;}
+body[data-theme="ios3"] [data-ipadnav="right"]{position: absolute; left: 305px; right: 5px;}
+body[data-theme="ios3"] [data-ipadnav="left"]{position: absolute; left: 5px; width: 300px; height: 44px; top: 0; background: url(svg/elements.svg) -54px -68px;}
+body[data-theme="ios3"] [data-ipadnav="left"]>a{margin-top: 7px; position: relative;}
+body[data-theme="ios3"] [data-ipadnav="left"]>.rightnav{margin-right: 10px;}
+body[data-theme="ios3"] [data-ipadnav] ~ h1{position: relative; left: 300px;}
+body[data-theme="ios3"] h1 ~ [data-ipadnav]:after{content: "Put the <h1> after the data-ipadnav elements"; color: red; background: yellow; display: block; height: 44px; position: fixed; top: 44px; left: 0; width: 755px; border: solid 1px red; line-height: 44px; text-align: center;}
+body[data-theme="ios3"] h1 ~ [data-ipadnav]~ [data-ipadnav]:after{display: none;}}
+@media screen and (width: 1024px){body[data-theme="ios3"]>header>nav{width: 1014px;}
+body[data-theme="ios3"]>header>h1{width: 1024px;}
+body[data-theme="ios3"] [data-ipadnav] ~ h1{width: 724px;}
+body[data-theme="ios3"] #main{width: 1024px; height: 704px;}
+body[data-theme="ios3"] #main section>nav a{background-position: 933px -110px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail] a{background-position: 933px -104px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] a{background: url('svg/elements.svg') 933px -87px no-repeat, -webkit-gradient(linear, left top, left bottom, color-stop(0, rgb(239,242,246)), color-stop(1, rgb(214,220,229))) no-repeat; background-size: auto auto, 88px 88px;}
+body[data-theme="ios3"] #main section>nav a.click{background: url('svg/elements.svg') 987px -110px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6));}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail] a.click{background: url('svg/elements.svg') 987px -104px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6));}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] a.click{background: -webkit-gradient(linear, left top, left bottom, color-stop(0, rgb(239,242,246)), color-stop(1, rgb(214,220,229))) no-repeat, url('svg/elements.svg') 987px -87px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6)); background-size: 88px 88px, auto auto, auto auto;}
+body[data-theme="ios3"] #main fieldset[data-input-type=select]>select{background: url('svg/elements.svg') 984px -300px no-repeat;}
+body[data-theme="ios3"] #main section,body[data-theme="ios3"] #main>aside,body[data-theme="ios3"] fieldset[data-input-type=textarea],body[data-theme="ios3"] #main fieldset[data-input-type=button]>input,body[data-theme="ios3"] #main fieldset[data-input-type=select]>select,body[data-theme="ios3"] #main fieldset[data-input-type=textarea]{width: 1004px;}
+body[data-theme="ios3"] #main section>article,body[data-theme="ios3"] #main fieldset[data-input-type=field]>input{width: 984px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=icon]>a>p{max-width: 939px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=none]>a>p{max-width: 979px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image]>a>p{max-width: 894px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>p,body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>small + p{max-width: 923px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>small{max-width: 920px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>p + small:before,body[data-theme="ios3"] #main fieldset[data-input-type=radiobutton]>label+input:before{width: 1002px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] small{max-width: 892px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=labelfield]>input{width: 814px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=labelfield]>label{max-width: 714px; width: 714px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=checkbox]>label{width: 884px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=textarea]>textarea{width: 976px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=radiobutton]>input:checked{background: url('svg/elements.svg') 929px 14px no-repeat;}
+body[data-theme="ios3"] [data-hide=ipad],body[data-theme="ios3"] [data-hide=landscape],body[data-theme="ios3"] [data-hide=ipad-landscape]{display: none;}
+body[data-theme="ios3"] #ipadmenu{height: 704px;}
+body[data-theme="ios3"] #ipadmenu ~ #main{width: 723px; right: 0;}
+body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent{width: 1024px;}
+body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent{width: 723px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav a{background-position: 632px -110px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=thumbnail] a{background-position: 632px -104px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=image] a{background: url('svg/elements.svg') 632px -87px no-repeat, -webkit-gradient(linear, left top, left bottom, color-stop(0, rgb(239,242,246)), color-stop(1, rgb(214,220,229))) no-repeat; background-size: auto auto, 88px 88px;}
+body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent section>nav a{background-position: 933px -110px;}
+body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent section>nav[data-image-type=thumbnail] a{background-position: 933px -104px;}
+body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent section>nav[data-image-type=image] a{background: url('svg/elements.svg') 933px -87px no-repeat, -webkit-gradient(linear, left top, left bottom, color-stop(0, rgb(239,242,246)), color-stop(1, rgb(214,220,229))) no-repeat; background-size: auto auto, 88px 88px;}
+body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent section>nav a{background-position: 632px -110px;}
+body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent section>nav[data-image-type=thumbnail] a{background-position: 632px -104px;}
+body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent section>nav[data-image-type=image] a{background: url('svg/elements.svg') 632px -87px no-repeat, -webkit-gradient(linear, left top, left bottom, color-stop(0, rgb(239,242,246)), color-stop(1, rgb(214,220,229))) no-repeat; background-size: auto auto, 88px 88px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav a.click{background: url('svg/elements.svg') 686px -110px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6));}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=thumbnail] a.click{background: url('svg/elements.svg') 686px -104px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6));}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=image] a.click{background: -webkit-gradient(linear, left top, left bottom, color-stop(0, rgb(239,242,246)), color-stop(1, rgb(214,220,229))) no-repeat, url('svg/elements.svg') 686px -87px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6)); background-size: 88px 88px, auto auto, auto auto;}
+body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=select]>select{background: url('svg/elements.svg') 683px -300px no-repeat;}
+body[data-theme="ios3"] #ipadmenu ~ #main section,body[data-theme="ios3"] #ipadmenu ~ #main>aside,body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=textarea],body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=button]>input,body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=select]>select,body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=textarea]{width: 703px;}
+body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent section,body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent>aside,body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent fieldset[data-input-type=textarea],body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent fieldset[data-input-type=button]>input,body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent fieldset[data-input-type=select]>select,body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent fieldset[data-input-type=textarea]{width: 1004px;}
+body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent section,body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent>aside,body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent fieldset[data-input-type=textarea],body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent fieldset[data-input-type=button]>input,body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent fieldset[data-input-type=select]>select,body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent fieldset[data-input-type=textarea]{width: 703px;}
+body[data-theme="ios3"] #ipadmenu ~ #main article{width: 685px;}
+body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent article{width: 984px;}
+body[data-theme="ios3"] #ipadmenu.oldcontent ~ #ipadmenu.newcontent ~ #main.newcontent article,body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=field]>input{width: 683px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=icon]>a>p{max-width: 638px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=none]>a>p{max-width: 678px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=image]>a>p{max-width: 593px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=thumbnail]>a>p,body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=thumbnail]>a>small + p{max-width: 622px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=thumbnail]>a>small{max-width: 920px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=thumbnail]>a>p + small:before,body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=radiobutton]>label+input:before{width: 701px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=image] small{max-width: 591px;}
+body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=labelfield]>input{width: 384px;}
+body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=labelfield]>label{max-width: 299px; width: 299px;}
+body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=checkbox]>label{width: 583px;}
+body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=textarea]>textarea{width: 675px;}
+body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=radiobutton]>input:checked{background: url('svg/elements.svg') 628px 14px no-repeat;}
+body[data-theme="ios3"] [data-ipadnav="right"]{width: 714px;}}
+@media screen and (width: 768px){body[data-theme="ios3"]>header>nav{width: 758px;}
+body[data-theme="ios3"]>header>h1{width: 768px;}
+body[data-theme="ios3"] [data-ipadnav] ~ h1{width: 468px;}
+body[data-theme="ios3"] #main{width: 768px; height: 960px;}
+body[data-theme="ios3"] #main section>nav a{background-position: 677px -110px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail] a{background-position: 677px -104px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] a{background: url('svg/elements.svg') 677px -87px no-repeat, -webkit-gradient(linear, left top, left bottom, color-stop(0, rgb(239,242,246)), color-stop(1, rgb(214,220,229))) no-repeat; background-size: auto auto, 88px 88px;}
+body[data-theme="ios3"] #main section>nav a.click{background: url('svg/elements.svg') 731px -110px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6));}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail] a.click{background: url('svg/elements.svg') 731px -104px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6));}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] a.click{background: -webkit-gradient(linear, left top, left bottom, color-stop(0, rgb(239,242,246)), color-stop(1, rgb(214,220,229))) no-repeat, url('svg/elements.svg') 731px -87px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6)); background-size: 88px 88px, auto auto, auto auto;}
+body[data-theme="ios3"] #main fieldset[data-input-type=select]>select{background: url('svg/elements.svg') 728px -300px no-repeat;}
+body[data-theme="ios3"] #main section,body[data-theme="ios3"] #main>aside,body[data-theme="ios3"] fieldset[data-input-type=textarea],body[data-theme="ios3"] #main fieldset[data-input-type=button]>input,body[data-theme="ios3"] #main fieldset[data-input-type=select]>select,body[data-theme="ios3"] #main fieldset[data-input-type=textarea]{width: 748px;}
+body[data-theme="ios3"] #main section>article,body[data-theme="ios3"] #main fieldset[data-input-type=field]>input{width: 728px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=icon]>a>p{max-width: 683px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=none]>a>p{max-width: 723px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image]>a>p{max-width: 638px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>p,body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>small + p{max-width: 667px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>small{max-width: 664px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=thumbnail]>a>p + small:before,body[data-theme="ios3"] #main fieldset[data-input-type=radiobutton]>label+input:before{width: 746px;}
+body[data-theme="ios3"] #main section>nav[data-image-type=image] small{max-width: 636px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=labelfield]>input{width: 407px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=labelfield]>label{max-width: 307px; width: 307px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=checkbox]>label{width: 628px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=textarea]>textarea{width: 720px;}
+body[data-theme="ios3"] #main fieldset[data-input-type=radiobutton]>input:checked{background: url('svg/elements.svg') 673px 14px no-repeat;}
+body[data-theme="ios3"] [data-hide=ipad],body[data-theme="ios3"] [data-hide=portrait],body[data-theme="ios3"] [data-hide=ipad-portrait]{display: none;}
+body[data-theme="ios3"] #ipadmenu{height: 960px;}
+body[data-theme="ios3"] #ipadmenu ~ #main{width: 467px; right: 0;}
+body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent{width: 768px;}
+body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent{width: 467px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section,body[data-theme="ios3"] #ipadmenu ~ #main>aside,body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=textarea],body[data-theme="ios3"] #ipadmenu ~  #main fieldset[data-input-type=button]>input,body[data-theme="ios3"] #ipadmenu ~  #main fieldset[data-input-type=select]>select,body[data-theme="ios3"] #ipadmenu ~  #main fieldset[data-input-type=textarea]{width: 447px;}
+body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent section,body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent>aside,body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent fieldset[data-input-type=textarea],body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent fieldset[data-input-type=button]>input,body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent fieldset[data-input-type=select]>select,body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent fieldset[data-input-type=textarea]{width: 748px;}
+body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent section,body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent>aside,body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=textarea],body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent fieldset[data-input-type=button]>input,body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent fieldset[data-input-type=select]>select,body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent fieldset[data-input-type=textarea]{width: 447px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav a{background-position: 376px -110px;}
+body[data-theme="ios3"] #ipadmenu ~ #main article{width: 429px;}
+body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent article{width: 728px;}
+body[data-theme="ios3"] #ipadmenu.oldcontent ~ #ipadmenu.newcontent ~ #main.newcontent article,body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=field]>input{width: 429px;}
+body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent section>nav a{background-position: 677px -110px;}
+body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent section>nav a{background-position: 376px -110px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=thumbnail] a{background-position: 376px -104px;}
+body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent section>nav[data-image-type=thumbnail] a{background-position: 677px -104px;}
+body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent section>nav[data-image-type=thumbnail] a{background-position: 376px -104px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=image] a{background: url('svg/elements.svg') 376px -87px no-repeat, -webkit-gradient(linear, left top, left bottom, color-stop(0, rgb(239,242,246)), color-stop(1, rgb(214,220,229))) no-repeat; background-size: auto auto, 88px 88px;}
+body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent section>nav[data-image-type=image] a{background: url('svg/elements.svg') 677px -87px no-repeat, -webkit-gradient(linear, left top, left bottom, color-stop(0, rgb(239,242,246)), color-stop(1, rgb(214,220,229))) no-repeat; background-size: auto auto, 88px 88px;}
+body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent section>nav[data-image-type=image] a{background: url('svg/elements.svg') 376px -87px no-repeat, -webkit-gradient(linear, left top, left bottom, color-stop(0, rgb(239,242,246)), color-stop(1, rgb(214,220,229))) no-repeat; background-size: auto auto, 88px 88px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav a.click{background: url('svg/elements.svg') 430px -110px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6));}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=thumbnail] a.click{background: url('svg/elements.svg') 430px -104px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6));}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=image] a.click{background: -webkit-gradient(linear, left top, left bottom, color-stop(0, rgb(239,242,246)), color-stop(1, rgb(214,220,229))) no-repeat, url('svg/elements.svg') 430px -87px no-repeat, -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6)); background-size: 88px 88px, auto auto, auto auto;}
+body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=select]>select{background: url('svg/elements.svg') 427px -300px no-repeat;}
+body[data-theme="ios3"] #ipadmenu.oldcontent ~ #main.newcontent fieldset[data-input-type=select]>select{background: url('svg/elements.svg') 728px -300px no-repeat;}
+body[data-theme="ios3"] #ipadmenu.newcontent ~ #main.newcontent fieldset[data-input-type=select]>select{background: url('svg/elements.svg') 427px -300px no-repeat;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=icon]>a>p{max-width: 382px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=none]>a>p{max-width: 422px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=image]>a>p{max-width: 337px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=thumbnail]>a>p,body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=thumbnail]>a>small + p{max-width: 366px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=thumbnail]>a>small{max-width: 363px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=thumbnail]>a>p + small:before,body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=radiobutton]>label+input:before{width: 445px;}
+body[data-theme="ios3"] #ipadmenu ~ #main section>nav[data-image-type=image] small{max-width: 335px;}
+body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=labelfield]>input{width: 257px;}
+body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=labelfield]>label{max-width: 157px; width: 157px;}
+body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=checkbox]>label{width: 327px;}
+body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=textarea]>textarea{width: 419px;}
+body[data-theme="ios3"] #ipadmenu ~ #main fieldset[data-input-type=radiobutton]>input:checked{background: url('svg/elements.svg') 372px 14px no-repeat;}
+body[data-theme="ios3"] [data-ipadnav="right"]{width: 458px;}}
+body[data-theme="ios3"] #ipadmenu{overflow-y: scroll; -webkit-overflow-scrolling: touch;}
+body[data-theme="ios3"] #ipadmenu a{display: block; width: 100%; height: 43px; border-bottom: 1px solid #d6d8da; border-top: 1px solid #eceef0; font-family: Arial, Helvetica, sans-serif; font-size: 17px; overflow-x: hidden;}
+body[data-theme="ios3"] #ipadmenu a[data-type=full]{display: block; width: 100%; height: 77px; background: white; border-top: 0; border-bottom: #e0e0e0 solid 1px;}
+body[data-theme="ios3"] #ipadmenu a:first-child{border-top: 0;}
+body[data-theme="ios3"] #ipadmenu a p{line-height: 43px; padding: 0 10px; margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; float: left; max-width: 280px; text-shadow: #ebecee 0 1px 0; display: block; font-weight: bold;}
+body[data-theme="ios3"] #ipadmenu a img~p{max-width: 238px;}
+body[data-theme="ios3"] #ipadmenu a[data-type=full] p{line-height: 15px; padding: 5px 10px;}
+body[data-theme="ios3"] #ipadmenu a[data-type=full] small{display: -webkit-box; -webkit-box-orient: vertical; text-overflow: ellipsis; overflow: hidden; max-height: 47px; -webkit-line-clamp: 3; float: left; padding: 0 10px; font-size: 12px; color: #808080;}
+body[data-theme="ios3"] #ipadmenu img{width: 32px; height: 32px; margin: 6px 0 0 10px; float: left;}
+body[data-theme="ios3"] #ipadmenu a.click{color: white; background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#058cf5), to(#015fe6)); text-shadow: none; border: 0; min-height: 45px;}
+body[data-theme="ios3"] #ipadmenu a.click img{margin: 7px 0 0 10px;}
+body[data-theme="ios3"] #ipadmenu a.click small{color: white;}
